@@ -1,0 +1,15 @@
+ <html>
+<head>
+    <title>Script</title>
+    <script type="text/javascript">
+        x = window.prompt("type a number");
+        y = window.prompt("type a number");
+        x = parseInt(x);
+        y = parseInt(y);
+        z = x + y;
+        document.write("<p>" + z + "</p>");
+    </script>
+</head>
+<body>
+</body>
+</html>
